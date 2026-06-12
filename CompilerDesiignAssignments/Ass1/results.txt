@@ -1,0 +1,19 @@
+Test Case 1:
+Input: abb
+Output: String is Accepted
+
+Test Case 2:
+Input: aabb
+Output: String is Accepted
+
+Test Case 3:
+Input: ab
+Output: String is Rejected
+
+Test Case 4:
+Input: bbbabb
+Output: String is Accepted
+
+Test Case 5:
+Input: aab
+Output: String is Rejected
